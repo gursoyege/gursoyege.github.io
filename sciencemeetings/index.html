@@ -62,31 +62,87 @@
 
           <div class="program">
 
-        <article class="talk-card">
-          <div class="date-block">
-            <span class="month">July</span>
-            <span class="day">16</span>
-            <span class="year">2026</span>
-            <span class="time">14:00</span>
-          </div>
-          <div class="talk-body">
-            <h3>Towards Robotic Environmental Monitoring - The Natural Intelligence Approach</h3>
-            <p class="speaker">Manolo Garabini · Associate Professor, University of Pisa</p>
-            <p class="meta-row">
-              <span class="pill">Conference Room</span>
-              <a class="pill neutral" href="manolo.garabini@unipi.it">Email</a>
-              <a class="pill neutral" href="https://www.nih2020.eu/">Website</a>
-            </p>
-            <details>
-              <summary>Abstract</summary>
-              <p>Environmental monitoring is becoming increasingly important to address biodiversity loss, climate change, and ecosystem degradation. Traditional monitoring approaches are often labor-intensive, expensive, and limited in spatial and temporal coverage. Recent advances in robotics and artificial intelligence offer new opportunities to develop autonomous systems capable of collecting high-quality environmental data in complex and unstructured natural environments. This talk presents the Natural Intelligence approach, developed within the European H2020 Natural Intelligence (NI) project, which draws inspiration from the adaptive capabilities of biological systems to design robots that are resilient, efficient, and able to operate with minimal human intervention. Rather than relying solely on increasingly complex AI models, the NI paradigm combines morphology, embodied intelligence, and learning to create robotic systems that naturally adapt to challenging environments. The presentation will illustrate how legged robots equipped with multimodal sensing can autonomously navigate forests, wetlands, and protected natural areas, acquiring environmental data while minimizing disturbance to ecosystems. Examples from real-world field deployments will demonstrate how adaptive locomotion, autonomous mission planning, and AI-based perception enable long-term biodiversity monitoring, habitat assessment, and ecological data collection. The talk concludes by discussing how Natural Intelligence can contribute to the next generation of environmental robotics, supporting scientists, conservation agencies, and public authorities in building scalable, sustainable, and data-driven ecosystem monitoring solutions.</p>
-            </details>
-            <details>
-              <summary>Biography</summary>
-              <p>Manolo Garabini graduated in Mechanical Engineering and received a Ph.D. degree in Robotics from the University of Pisa, where he is currently an Associate Professor. His main research interests are in the design, planning, and control of soft and adaptive robots, from actuators to end-effectors such as hands, grippers, and feet, as well as complex multi-degree-of-freedom systems. Part of his research has focused on theoretically demonstrating the effectiveness of soft and adaptive robots in high-performance, energy-efficient, and resilient tasks through analytical and numerical optimization methods. He contributed to the development of modular Variable Stiffness Actuators and to the design of the joints and lower body of the humanoid robot WALK-MAN. He participated in the DARPA Robotics Challenge and in a field deployment in Amatrice, Italy, following the 2016 earthquake. He also co-designed the hardware and software of WRAPP-up, a dual-arm robot for flexible picking and palletizing, as well as a robotic system for film unwrapping. More recently, he has contributed to algorithms based on optimal control and learning for minimum-time motion planning and control under uncertainty. He was Principal Investigator for the University of Pisa in the H2020 THING project, coordinator of the H2020 Natural Intelligence project, and coordinator of the Dysturbance sub-project within the H2020 EUROBENCH project. He is currently the Principal Investigator of the FISA-2023 OCCAM personal grant and co-founder of qbrobotics s.r.l. and XStar Motion s.r.l.</p>
-            </details>
-          </div>
-        </article>
+
+            <article class="talk-card">
+              <div class="date-block">
+                <span class="month">Oct</span>
+                <span class="day">07</span>
+                <span class="year">2026</span>
+                <span class="time">14:00</span>
+              </div>
+              <div class="talk-body">
+                <h3>Going Beyond Human Demonstrations: Learning Loco-Manipulation Skills with Humanoid Robots</h3>
+                <p class="speaker">Victor Dhédin · PhD Candidate, Technical University of Munich (TUM)</p>
+                <p class="meta-row">
+                  <span class="pill">Salle Hourgade</span>
+                  <a class="pill neutral" href="mailto:victor.dhedin@tum.de">Email</a>
+                  <a class="pill neutral" href="https://www.ce.cit.tum.de/en/aipd/members/victor-dhedin/">Website</a>
+                </p>
+                <details>
+                  <summary>Abstract</summary>
+                  <p>Humanoid loco-manipulation is often learned from human demonstrations, limiting the diversity and scalability of learned behaviors. We explore how to go beyond these demonstrations by combining generative trajectory models, planning, and reinforcement learning to autonomously discover, sequence and execute novel loco-manipulation skills.</p>
+                </details>
+                <details>
+                  <summary>Biography</summary>
+                  <p>Victor Dhédin is a 2nd year PhD candidate at the Technical University of Munich (TUM) under the supervision of Prof. Majid Khadiv. He graduated from CentraleSupélec (University Paris-Saclay) in France with a dual degree in Robotics from the University of Lorraine. His research focuses on solving loco-manipulation tasks with humanoid robots.</p>
+                </details>
+              </div>
+            </article>
+    
+            <article class="talk-card">
+              <div class="date-block">
+                <span class="month">Sep</span>
+                <span class="day">29</span>
+                <span class="year">2026</span>
+                <span class="time">10:00</span>
+              </div>
+              <div class="talk-body">
+                <h3>Contact Reasoning in Model-Based Control for Legged and Hybrid Locomotion: Beyond Prescribed Contact Schedules</h3>
+                <p class="speaker">Andrea Patrizi · Postdoctoral Researcher, Italian Institute of Technology (IIT)</p>
+                <p class="meta-row">
+                  <span class="pill">Salle séminaire</span>
+                  <a class="pill neutral" href="mailto:andrea.patrizi@iit.it">Email</a>
+                  <a class="pill neutral" href="https://github.com/AndrePatri">Website</a>
+                </p>
+                <details>
+                  <summary>Abstract</summary>
+                  <p>Legged and hybrid robots rely on contacts to generate motion, yet deciding when contacts should be created, maintained, or broken remains one of the main challenges in online control. Most model-based approaches simplify this problem by prescribing contact schedules in advance. While effective, this limits the ability of the controller to adapt its contact behavior online and to generate motions beyond predefined gaits.</p>
+                  <p>This talk explores how contact reasoning can be effectively incorporated into model-based control without giving up the structure, physical consistency, and constraint handling provided by optimization-based methods.</p>
+                  <p>I will first present a learning-augmented MPC framework in which reinforcement learning adapts contact schedules and navigation while a full rigid-body MPC handles motion generation. I will then consider the same problem from a complementary perspective, using differentiable rigid-contact simulation and regularized sensitivities to enable contact-implicit trajectory optimization. Finally, I will present recent results extending this formulation from offline optimization to online MPC.</p>
+                </details>
+                <details>
+                  <summary>Biography</summary>
+                  <p>Andrea Patrizi is a Postdoctoral Researcher in the Humanoids &amp; Human Centered Mechatronics group at the Italian Institute of Technology (IIT), where he recently completed his PhD in Advanced and Humanoid Robotics. He received his M.Sc. in Mechanical Engineering from Sapienza University of Rome in 2021. His research lies at the intersection of model predictive control, reinforcement learning, and contact-rich robotics, with a focus on motion generation for legged and hybrid systems. During his PhD, he also spent six months as a visiting researcher at the Robot Motor Intelligence (RoMI) Lab at Heriot-Watt University, under the supervision of Carlos Mastalli, where he worked on differentiable contact simulation and contact-implicit optimization. He is currently continuing this line of research toward real-time model-based control of contact-rich motions.</p>
+                </details>
+              </div>
+            </article>
+    
+    
+            <article class="talk-card">
+              <div class="date-block">
+                <span class="month">July</span>
+                <span class="day">16</span>
+                <span class="year">2026</span>
+                <span class="time">14:00</span>
+              </div>
+              <div class="talk-body">
+                <h3>Towards Robotic Environmental Monitoring - The Natural Intelligence Approach</h3>
+                <p class="speaker">Manolo Garabini · Associate Professor, University of Pisa</p>
+                <p class="meta-row">
+                  <span class="pill">Conference Room</span>
+                  <a class="pill neutral" href="manolo.garabini@unipi.it">Email</a>
+                  <a class="pill neutral" href="https://www.nih2020.eu/">Website</a>
+                </p>
+                <details>
+                  <summary>Abstract</summary>
+                  <p>Environmental monitoring is becoming increasingly important to address biodiversity loss, climate change, and ecosystem degradation. Traditional monitoring approaches are often labor-intensive, expensive, and limited in spatial and temporal coverage. Recent advances in robotics and artificial intelligence offer new opportunities to develop autonomous systems capable of collecting high-quality environmental data in complex and unstructured natural environments. This talk presents the Natural Intelligence approach, developed within the European H2020 Natural Intelligence (NI) project, which draws inspiration from the adaptive capabilities of biological systems to design robots that are resilient, efficient, and able to operate with minimal human intervention. Rather than relying solely on increasingly complex AI models, the NI paradigm combines morphology, embodied intelligence, and learning to create robotic systems that naturally adapt to challenging environments. The presentation will illustrate how legged robots equipped with multimodal sensing can autonomously navigate forests, wetlands, and protected natural areas, acquiring environmental data while minimizing disturbance to ecosystems. Examples from real-world field deployments will demonstrate how adaptive locomotion, autonomous mission planning, and AI-based perception enable long-term biodiversity monitoring, habitat assessment, and ecological data collection. The talk concludes by discussing how Natural Intelligence can contribute to the next generation of environmental robotics, supporting scientists, conservation agencies, and public authorities in building scalable, sustainable, and data-driven ecosystem monitoring solutions.</p>
+                </details>
+                <details>
+                  <summary>Biography</summary>
+                  <p>Manolo Garabini graduated in Mechanical Engineering and received a Ph.D. degree in Robotics from the University of Pisa, where he is currently an Associate Professor. His main research interests are in the design, planning, and control of soft and adaptive robots, from actuators to end-effectors such as hands, grippers, and feet, as well as complex multi-degree-of-freedom systems. Part of his research has focused on theoretically demonstrating the effectiveness of soft and adaptive robots in high-performance, energy-efficient, and resilient tasks through analytical and numerical optimization methods. He contributed to the development of modular Variable Stiffness Actuators and to the design of the joints and lower body of the humanoid robot WALK-MAN. He participated in the DARPA Robotics Challenge and in a field deployment in Amatrice, Italy, following the 2016 earthquake. He also co-designed the hardware and software of WRAPP-up, a dual-arm robot for flexible picking and palletizing, as well as a robotic system for film unwrapping. More recently, he has contributed to algorithms based on optimal control and learning for minimum-time motion planning and control under uncertainty. He was Principal Investigator for the University of Pisa in the H2020 THING project, coordinator of the H2020 Natural Intelligence project, and coordinator of the Dysturbance sub-project within the H2020 EUROBENCH project. He is currently the Principal Investigator of the FISA-2023 OCCAM personal grant and co-founder of qbrobotics s.r.l. and XStar Motion s.r.l.</p>
+                </details>
+              </div>
+            </article>
             
             <article class="talk-card">
               <div class="date-block">
