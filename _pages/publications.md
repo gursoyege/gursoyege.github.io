@@ -8,7 +8,7 @@ author_profile: true
 
 ## Journals
 
-- **E. Gursoy**, R. Passama, A. Cherubini, "Push-and-Reach: Penetration-Bounded Dual-Arm Planning in Cluttered Canopies," *IEEE Robotics and Automation Letters (**R-AL**)*, 2027.
+- **E. Gursoy**, R. Passama, A. Cherubini, "Push-and-Reach: Penetration-Bounded Dual-Arm Planning in Cluttered Canopies," *IEEE Robotics and Automation Letters (**RA-L**)*, 2027.
 - **E. Gursoy**, N. Mansard, "TriScore: Post-Hoc Out-of-Distribution Detection with Energy, Boundary Probes, and Transform Consistency," *Transactions on Machine Learning Research (**TMLR**)*, 2026.
 - **E. Gursoy**, S. Tarbouriech, A. Cherubini, "Can Robots Mold Soft Plastic Materials by Shaping Depth Images?" *IEEE Transactions on Robotics (**T-RO**)*, 2023.
 
